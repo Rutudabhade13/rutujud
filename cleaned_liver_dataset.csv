@@ -1,0 +1,11 @@
+Age,Gender,TB,DB,TP,LiverPatient,LiverPatient_Numeric,Gender_Numeric
+65,Female,0.7,0.1,6.8,Yes,1,0
+62,Male,7.3,4.1,7.0,Yes,1,1
+62,Male,7.3,4.1,7.0,Yes,1,1
+58,Male,1.0,0.4,6.8,Yes,1,1
+72,Male,3.9,2.0,6.8,Yes,1,1
+46,Male,1.8,0.7,7.6,Yes,1,1
+26,Female,0.9,0.2,4.5,No,0,0
+29,Female,4.5,0.3,6.3,Yes,1,0
+17,Male,0.9,0.3,5.4,No,0,1
+29,Male,3.6,0.1,6.8,No,0,1
